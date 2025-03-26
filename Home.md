@@ -1,0 +1,1 @@
+![You look into the lightbulb.](https://imgur.com/a/GcHYMzj)
